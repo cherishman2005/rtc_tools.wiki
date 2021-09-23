@@ -9,7 +9,7 @@
 
 （1）解压linux-bcecmd-0.3.0.zip，将bcecmd执行文件拷贝到/usr/bin
 
-（2）执行`bcecmd -c`
+（2）执行指令`bcecmd -c`
 
 ```
 # export LANG=en_US.UTF-8
