@@ -44,6 +44,7 @@ bcecmd bos sync trainset bos:/yydataset/zhangbiwu
 bcecmd bos sync bos:/seaweedfs/third_party/  third_party
 ```
 
+
 # 参考连接
 
 bos安装
