@@ -1,12 +1,36 @@
-# bos上传
 
+# bos上传下载
 
-# bos下载
+以linux为示例，下载
+
+## 配置bos
 
 ```
-
+# export LANG=en_US.UTF-8
+# bcecmd -c
+Your Access Key ID [none]: xxxxx
+Your Secret Access Key ID [none]: xxxxxx
+Your Security Token []: 
+Default Region Name [bj]: bd
+Default Domain [bj.bcebos.com]: bd.bcebos.com
+Default use auto switch domain [yes]yes
+Default breakpoint_file_expiration [7] days: 30
+Default use https protocol [no]no
+Default multi upload thread num [10]: 20
+Default sync processing num [10]: 50
+Default multi upload part size [10] MB (Must be positive integer and equal or greater than 1) : 100
 ```
 
+## bos上传
+
+
+## bos下载
+- [bos下载参数说明](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3#object%E4%B8%8B%E8%BD%BD)
+
+同步下载示例
+```
+bcecmd bos sync bos:/seaweedfs/third_party/  third_party
+```
 
 # 参考连接
 
