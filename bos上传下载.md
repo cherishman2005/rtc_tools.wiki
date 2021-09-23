@@ -1,7 +1,9 @@
 
 # bos上传下载
 
-以linux为示例，下载
+以linux为示例，下载bcecmd
+
+- [linux-bcecmd-0.3.0.zip](https://sdk.bce.baidu.com/console-sdk/linux-bcecmd-0.3.0.zip)
 
 ## 配置bos
 
@@ -23,6 +25,12 @@ Default multi upload part size [10] MB (Must be positive integer and equal or gr
 
 ## bos上传
 
+- [bos上传参数说明](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3#object%E4%B8%8A%E4%BC%A0)
+
+同步上传示例
+```
+bcecmd bos sync trainset bos:/yydataset/zhangbiwu
+```
 
 ## bos下载
 - [bos下载参数说明](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3#object%E4%B8%8B%E8%BD%BD)
