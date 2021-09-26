@@ -84,6 +84,9 @@ bcecmd bos sync bos:/seaweedfs/third_party/  third_party
 
 * 上传数据容量较小时，采用非压缩方式上传，不用做压缩解压操作。-- 简单方便。
 
+# bos支持go/php/python/C++ sdk/api开发
+
+- [sdk](https://cloud.baidu.com/doc/BOS/s/ukca9bn9w)
 
 # 参考连接
 
