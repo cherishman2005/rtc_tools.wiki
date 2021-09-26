@@ -86,6 +86,8 @@ bcecmd bos sync bos:/seaweedfs/third_party/  third_party
 
 # bos支持go/php/python/C++ sdk/api开发
 
+需要集成sdk到程序时参考接口文档。
+
 - [sdk](https://cloud.baidu.com/doc/BOS/s/ukca9bn9w)
 
 # 参考连接
