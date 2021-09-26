@@ -27,6 +27,17 @@ Default sync processing num [10]: 50
 Default multi upload part size [10] MB (Must be positive integer and equal or greater than 1) : 100
 ```
 
+| Name      |        | Description                 |
+| --------- | ------ | --------------------------- |
+| Your Access Key ID [none]|  | Id（让bos申请人提供）        |
+| Your Secret Access Key ID|  | 秘钥（让bos申请人提供）      |
+| Default Region Name| Region  | region跟bos申请人员确认     |
+| Default Domain| Domain | region跟bos申请人员确认           |
+| Default multi upload thread num|  | 建议填20               |
+| Default sync processing num|  | 建议填50（性能较好）        |
+| Default multi upload part size|  | 建议填100               |
+
+
 ## bos上传
 
 - [bos上传参数说明](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3#object%E4%B8%8A%E4%BC%A0)
