@@ -68,7 +68,7 @@ bcecmd bos cp 2314776959-1280x720.yuv bos:/seaweedfs
 ## bos下载
 - [bos下载参数说明](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3#object%E4%B8%8B%E8%BD%BD)
 
-### 同步批量下载示例
+### 同步批量下载操作示例
 ```
 bcecmd bos sync bos:/seaweedfs/third_party/  third_party
 ```
@@ -78,7 +78,19 @@ bcecmd bos sync bos:/seaweedfs/third_party/  third_party
 | bos:/seaweedfs/third_party/|  | bos路径（参看bos bucket控制台页面）        |
 | third_party|  | 本地路径      |
 
-# 上传bos性能比较
+### 下载单个文件操作示例
+
+```
+bcecmd bos cp bos:/seaweedfs/2314776959-1280x720.yuv  2314776959-1280x720.yuv
+```
+
+| Name      |        | Description                 |
+| --------- | ------ | --------------------------- |
+| bos:/seaweedfs/2314776959-1280x720.yuv |  | bos文件路径（参看bos bucket控制台页面）        |
+| 2314776959-1280x720.yuv|  | 本地文件路径      |
+
+
+# 批量上传bos性能比较
 
 并发线程数：20，并发处理数据：50
 
