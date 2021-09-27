@@ -68,7 +68,7 @@ bcecmd bos cp 2314776959-1280x720.yuv bos:/seaweedfs
 ## bos下载
 - [bos下载参数说明](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3#object%E4%B8%8B%E8%BD%BD)
 
-同步下载示例
+### 同步批量下载示例
 ```
 bcecmd bos sync bos:/seaweedfs/third_party/  third_party
 ```
