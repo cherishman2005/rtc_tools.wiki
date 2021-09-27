@@ -49,7 +49,7 @@ bcecmd bos sync trainset bos:/yydataset/zhangbiwu
 
 | Name      |        | Description                 |
 | --------- | ------ | --------------------------- |
-| trainset |  | 本地路径      |
+| trainset |  | 本地文件夹路径      |
 | bos:/yydataset/zhangbiwu |  | bos路径（参看bos bucket控制台页面）        |
 
 
@@ -61,7 +61,7 @@ bcecmd bos cp 2314776959-1280x720.yuv bos:/seaweedfs
 
 | Name      |        | Description                 |
 | --------- | ------ | --------------------------- |
-| 2314776959-1280x720.yuv|  | 本地文件      |
+| 2314776959-1280x720.yuv|  | 本地文件路径      |
 | bos:/seaweedfs |  | bos路径（参看bos bucket控制台页面）        |
 
 
@@ -76,7 +76,7 @@ bcecmd bos sync bos:/seaweedfs/third_party/  third_party
 | Name      |        | Description                 |
 | --------- | ------ | --------------------------- |
 | bos:/seaweedfs/third_party/|  | bos路径（参看bos bucket控制台页面）        |
-| third_party|  | 本地路径      |
+| third_party|  | 本地文件夹路径      |
 
 ### 下载单个文件操作示例
 
