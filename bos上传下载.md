@@ -42,7 +42,7 @@ Default multi upload part size [10] MB (Must be positive integer and equal or gr
 
 - [bos上传参数说明](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3#object%E4%B8%8A%E4%BC%A0)
 
-同步上传示例
+### 同步批量上传示例
 ```
 bcecmd bos sync trainset bos:/yydataset/zhangbiwu
 ```
@@ -51,6 +51,18 @@ bcecmd bos sync trainset bos:/yydataset/zhangbiwu
 | --------- | ------ | --------------------------- |
 | trainset |  | 本地路径      |
 | bos:/yydataset/zhangbiwu |  | bos路径（参看bos bucket控制台页面）        |
+
+
+### 上传单各文件示例
+
+```
+bcecmd bos cp 2314776959-1280x720.yuv bos:/seaweedfs
+```
+
+| Name      |        | Description                 |
+| --------- | ------ | --------------------------- |
+| 2314776959-1280x720.yuv|  | 本地文件      |
+| bos:/seaweedfs |  | bos路径（参看bos bucket控制台页面）        |
 
 
 ## bos下载
