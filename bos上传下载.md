@@ -53,7 +53,7 @@ bcecmd bos sync trainset bos:/yydataset/zhangbiwu
 | bos:/yydataset/zhangbiwu |  | bos路径（参看bos bucket控制台页面）        |
 
 
-### 上传单各文件示例
+### 上传单个文件示例
 
 ```
 bcecmd bos cp 2314776959-1280x720.yuv bos:/seaweedfs
