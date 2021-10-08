@@ -62,3 +62,5 @@ end
 - [Overriding the default Linux kernel 20-second TCP socket connect timeout](http://www.sekuda.com/overriding_the_default_linux_kernel_20_second_tcp_socket_connect_timeout)
 
 - [MySQL Connection Timeouts](https://www.percona.com/blog/2011/04/19/mysql-connection-timeouts/)
+
+- [tcp timeout](https://ms2008.github.io/2017/04/14/tcp-timeout/)
