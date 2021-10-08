@@ -18,7 +18,7 @@ timeout
 
 我们知道在 TCP 的三次握手中，Client 发送 SYN，Server 收到之后回 SYN_ACK，接着 Client 再回 ACK，这时 Client 便完成了 connect() 调用，进入 ESTAB 状态。如果 Client 发送 SYN 之后，由于网络原因或者其他问题没有收到 Server 的 SYN_ACK，那么这时 Client 便会重传 SYN。重传的次数由内核参数 net.ipv4.tcp_syn_retries 控制，重传的间隔为 [1,3,7,15,31]s 等。(有很多文章都说是 [3,6,9]s 等，不过根据我的抓包分析，貌似不太符合，如下图)
 
-Alt text
+![image](https://user-images.githubusercontent.com/17688273/136530650-2ee5f033-20f5-4d5b-b5c2-38b8a9d1bab3.png)
 
 如果 Client 重传完所有 SYN 之后依然没有收到 SYN_ACK，那么这时 connect() 调用便会抛出 connection timeout 错误。如果 Client 在重传 SYN 期间，Client 的 sock timeout 时间到了，那么这时 connect() 会抛出 timeout 错误。
 
@@ -36,19 +36,26 @@ end
 ```
 
 先来复现第一种情况
-```
-110: Connection timed out
-```
+
+## 110: Connection timed out
+
 我先把 net.ipv4.tcp_syn_retries 置为 1，也就是说现在会重传1次 SYN，需要等待 SYN_ACK 的时间为 3s。
+
+![image](https://user-images.githubusercontent.com/17688273/136530895-6fb49cc3-80af-49d7-9194-c37fd1aa73c5.png)
+
+![image](https://user-images.githubusercontent.com/17688273/136530918-41d0ff01-c625-429a-8463-ad6003c47b69.png)
 
 可以看到符合预期
 
 再来复现另外一种情况
-```
-timeout
-```
+
+## timeout
+
 这回把 net.ipv4.tcp_syn_retries 置为 5，也就是说现在会重传5次 SYN，需要等待 SYN_ACK 的时间为 63s。
 
+![image](https://user-images.githubusercontent.com/17688273/136530999-6d6159c2-2be6-4cd0-af11-083f2988e5ef.png)
+
+![image](https://user-images.githubusercontent.com/17688273/136531022-1185f0ea-720b-4075-bc25-d3c88f58b793.png)
 
 # 参考资料
 
