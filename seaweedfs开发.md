@@ -1,6 +1,6 @@
 # seaweedfs开发
 
-
+![image](https://user-images.githubusercontent.com/17688273/136527191-b91b2c4b-8951-4603-9fa7-f057a9dfe59b.png)
 
 ## 查询volume逻辑卷的副本
 
