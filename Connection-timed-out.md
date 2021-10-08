@@ -51,5 +51,7 @@ timeout
 
 
 # 参考资料
-Overriding the default Linux kernel 20-second TCP socket connect timeout
-MySQL Connection Timeouts
+
+- [Overriding the default Linux kernel 20-second TCP socket connect timeout](http://www.sekuda.com/overriding_the_default_linux_kernel_20_second_tcp_socket_connect_timeout)
+
+- [MySQL Connection Timeouts](https://www.percona.com/blog/2011/04/19/mysql-connection-timeouts/)
