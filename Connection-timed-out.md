@@ -1,19 +1,15 @@
-
 # Connection timed out
 
-Connection timed out示例
-```
-2021/10/08 14:50:02.470 [W]  upload fail: http://upload.filer.yy.com:9889/dataset/zhengkangyuan/face_backup/face_dataset_ori/pack.vggface2_train_tar.filtered_0917/n005124/0179_01.jpg 500 [{"error":"Post http://10.20.170.101:9625/6589,82b3aed1a2a66244: dial tcp 10.20.170.101:9625: connect: connection timed out"}]
-```
 
 如果你的 Nginx 服务器流量足够大，足够繁忙。可能你会在 Nginx 的 error log 中看到下面这样的日志：
 
 ![image](https://user-images.githubusercontent.com/17688273/136523168-58d35f3c-dd5f-4e4b-b621-3272424a9f93.png)
 
 如果你去仔细观察，会发现这两个的 timeout 似乎有些不太一样：
-
+```
 110: Connection timed out
 timeout
+```
 那这两种 timeout 有什么区别？分别在什么情况下会发生？
 
 首先无论是哪种语言，不管是客户端还是服务端，在 TCP 编程中通常都可以为 sock 设置一个 timeout 时间。而这个 timeout 又可以细分为 connect timeout、read timeout、write timeout。read timeout 和 write timeout 必须是在 connect 之后才能发生，今天不做过多讨论。上面那两种 timeout 均属于 connect timeout。
