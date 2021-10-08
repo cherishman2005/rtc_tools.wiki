@@ -1,5 +1,7 @@
 # seaweedfs开发
 
+
+
 ## 查询volume逻辑卷的副本
 
 ```
@@ -14,3 +16,13 @@ curl "http://10.26.133.23:9533/dir/lookup?volumeId=5116&pretty=y"
   ]
 }
 ```
+
+# seaweedfs跨机房代理缓存
+
+跨机房加速的部署应该是这样做的：（varnish代理 将 小文件系统的数据cache到本地）-- 典型的cdn 缓存加速原理。
+![image](https://user-images.githubusercontent.com/17688273/136526636-dde46d8b-95e7-4cc9-9c49-c857a288470f.png)
+
+
+# 参考链接
+
+- [https://github.com/chrislusf/seaweedfs/wiki](https://github.com/chrislusf/seaweedfs/wiki)
