@@ -8,7 +8,7 @@ Connection timed out示例
 
 如果你的 Nginx 服务器流量足够大，足够繁忙。可能你会在 Nginx 的 error log 中看到下面这样的日志：
 
-
+![image](https://user-images.githubusercontent.com/17688273/136523168-58d35f3c-dd5f-4e4b-b621-3272424a9f93.png)
 
 如果你去仔细观察，会发现这两个的 timeout 似乎有些不太一样：
 
