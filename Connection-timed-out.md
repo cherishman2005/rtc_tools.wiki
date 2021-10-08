@@ -34,16 +34,19 @@ if not ok then
     return
 end
 ```
-先来复现第一种情况
 
+先来复现第一种情况
+```
 110: Connection timed out
+```
 我先把 net.ipv4.tcp_syn_retries 置为 1，也就是说现在会重传1次 SYN，需要等待 SYN_ACK 的时间为 3s。
 
 可以看到符合预期
 
 再来复现另外一种情况
-
+```
 timeout
+```
 这回把 net.ipv4.tcp_syn_retries 置为 5，也就是说现在会重传5次 SYN，需要等待 SYN_ACK 的时间为 63s。
 
 
