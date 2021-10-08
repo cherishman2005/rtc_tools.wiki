@@ -46,7 +46,6 @@ end
 timeout
 这回把 net.ipv4.tcp_syn_retries 置为 5，也就是说现在会重传5次 SYN，需要等待 SYN_ACK 的时间为 63s。Alt textAlt text
 
-Bingo!
 
 参考资料
 Overriding the default Linux kernel 20-second TCP socket connect timeout
