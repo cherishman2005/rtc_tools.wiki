@@ -20,7 +20,7 @@ Alt text
 如果 Client 重传完所有 SYN 之后依然没有收到 SYN_ACK，那么这时 connect() 调用便会抛出 connection timeout 错误。如果 Client 在重传 SYN 期间，Client 的 sock timeout 时间到了，那么这时 connect() 会抛出 timeout 错误。
 
 下面是我用 Lua 写的测试用例，可以看到我为 sock 设置了 60s 的超时时间：
-
+```
 local red = redis:new()
 red:set_timeout(60000)
 
@@ -30,6 +30,7 @@ if not ok then
     ngx.log(ngx.ERR, "failed to connect: ", err)
     return
 end
+```
 先来复现第一种情况
 
 110: Connection timed out
