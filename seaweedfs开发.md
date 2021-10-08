@@ -2,6 +2,11 @@
 
 ![image](https://user-images.githubusercontent.com/17688273/136527191-b91b2c4b-8951-4603-9fa7-f057a9dfe59b.png)
 
+* Master：volume管理
+* Volume：文件存储
+* Filer：文件管理
+
+
 ## 查询volume逻辑卷的副本
 
 ```
