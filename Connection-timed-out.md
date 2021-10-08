@@ -1,7 +1,14 @@
 
+# Connection timed out
+
+Connection timed out示例
+```
+2021/10/08 14:50:02.470 [W]  upload fail: http://upload.filer.yy.com:9889/dataset/zhengkangyuan/face_backup/face_dataset_ori/pack.vggface2_train_tar.filtered_0917/n005124/0179_01.jpg 500 [{"error":"Post http://10.20.170.101:9625/6589,82b3aed1a2a66244: dial tcp 10.20.170.101:9625: connect: connection timed out"}]
+```
+
 如果你的 Nginx 服务器流量足够大，足够繁忙。可能你会在 Nginx 的 error log 中看到下面这样的日志：
 
-Alt text
+
 
 如果你去仔细观察，会发现这两个的 timeout 似乎有些不太一样：
 
