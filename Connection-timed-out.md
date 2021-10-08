@@ -53,9 +53,9 @@ end
 
 这回把 net.ipv4.tcp_syn_retries 置为 5，也就是说现在会重传5次 SYN，需要等待 SYN_ACK 的时间为 63s。
 
-![image](https://user-images.githubusercontent.com/17688273/136530999-6d6159c2-2be6-4cd0-af11-083f2988e5ef.png)
+![image](https://user-images.githubusercontent.com/17688273/136531201-5408eac3-64d9-42a3-95df-15b95df999b7.png)
 
-![image](https://user-images.githubusercontent.com/17688273/136531022-1185f0ea-720b-4075-bc25-d3c88f58b793.png)
+![image](https://user-images.githubusercontent.com/17688273/136531223-fdc34985-c754-46a1-8fd1-f881dab0fd38.png)
 
 # 参考资料
 
