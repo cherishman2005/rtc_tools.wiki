@@ -5,6 +5,11 @@
 
 - [linux-bcecmd-0.3.0.zip](https://sdk.bce.baidu.com/console-sdk/linux-bcecmd-0.3.0.zip)
 
+下载指令
+```
+wget https://sdk.bce.baidu.com/console-sdk/linux-bcecmd-0.3.0.zip
+```
+
 ## 配置bos
 
 （1）解压linux-bcecmd-0.3.0.zip，将bcecmd执行文件拷贝到/usr/bin
@@ -113,6 +118,12 @@ bcecmd bos cp bos:/seaweedfs/2314776959-1280x720.yuv  2314776959-1280x720.yuv
 需要集成sdk到程序时参考接口文档。
 
 - [sdk](https://cloud.baidu.com/doc/BOS/s/ukca9bn9w)
+
+# 附注
+
+![image](https://user-images.githubusercontent.com/17688273/136653896-8c90ca22-bd35-47b5-9ebb-c56bf366d2cd.png)
+
+- [https://cloud.baidu.com/doc/BOS/s/hjwvyqds3](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3)
 
 # 参考连接
 
