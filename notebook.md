@@ -5,6 +5,11 @@
 
 非常完整的一个github开源：图片内容检索。包括了数据集。
 
+# 舞姿识别
+
+- [人工智能舞姿识别](https://mc.dfrobot.com.cn/thread-308376-1-1.html)
+
+- [https://github.com/startnew/dance_score_android](https://github.com/startnew/dance_score_android)
 
 # FAQ
 
