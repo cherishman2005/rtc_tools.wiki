@@ -130,3 +130,5 @@ bcecmd bos cp bos:/seaweedfs/2314776959-1280x720.yuv  2314776959-1280x720.yuv
 bos安装
 
 - [https://cloud.baidu.com/doc/BOS/s/hjwvyqds3](https://cloud.baidu.com/doc/BOS/s/hjwvyqds3)
+
+- [阿里云oss同步上传工具](https://help.aliyun.com/document_detail/193394.html?spm=5176.21213303.J_6704733920.14.49a73edax8CARd&scm=20140722.S_help%40%40%E6%96%87%E6%A1%A3%40%40193394.S_0%2Bos0.ID_193394-RL_obs%20sync%E5%90%8C%E6%AD%A5-OR_helpmain-V_2-P0_1)
