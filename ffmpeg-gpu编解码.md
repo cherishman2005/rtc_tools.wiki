@@ -9,3 +9,11 @@ NVIDIA-SMI 440.64.00    Driver Version: 440.64.00    CUDA Version: 10.2
 
 
 NVIDIA-Linux-x86_64-440.64.00.run
+
+
+## cuda版本
+
+```
+# cat /usr/local/cuda/version.txt 
+CUDA Version 10.2.89
+```
