@@ -28,7 +28,7 @@ Default use auto switch domain [yes]yes
 Default breakpoint_file_expiration [7] days: 30
 Default use https protocol [no]no
 Default multi upload thread num [10]: 20
-Default sync processing num [10]: 50
+Default sync processing num [10]: 100
 Default multi upload part size [10] MB (Must be positive integer and equal or greater than 1) : 100
 ```
 
@@ -39,7 +39,7 @@ Default multi upload part size [10] MB (Must be positive integer and equal or gr
 | Default Region Name| Region  | region跟bos申请人员确认     |
 | Default Domain| Domain | region跟bos申请人员确认           |
 | Default multi upload thread num|  | 建议填20               |
-| Default sync processing num|  | 建议填50（性能较好）        |
+| Default sync processing num|  | 建议填100（性能较好）       |
 | Default multi upload part size|  | 建议填100               |
 
 
