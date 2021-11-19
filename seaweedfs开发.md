@@ -7,6 +7,12 @@
 * Filer：文件管理
 
 
+## 查询文件夹下的文件和volumeId
+
+```
+curl -H "Accept: application/json" "http://filer.ai.yy.com:9899/dataset/zhangbiwu/?pretty=y"
+```
+
 ## 查询volume逻辑卷的副本
 
 ```
