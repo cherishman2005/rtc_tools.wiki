@@ -77,5 +77,7 @@ ftp 127.0.0.1
 # FAQ
 
 .tar
+
 解包：tar xvf FileName.tar
+
 打包：tar cvf FileName.tar DirName
