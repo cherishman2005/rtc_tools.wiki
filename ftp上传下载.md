@@ -73,3 +73,9 @@ ftp 127.0.0.1
 　　bye：中断与服务器的连接。
 
 　　ftp> bye (回车)
+
+# FAQ
+
+.tar
+解包：tar xvf FileName.tar
+打包：tar cvf FileName.tar DirName
