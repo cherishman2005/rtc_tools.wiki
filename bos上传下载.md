@@ -34,7 +34,7 @@ Default multi upload part size [10] MB (Must be positive integer and equal or gr
 
 | Name      |        | Description                 |
 | --------- | ------ | --------------------------- |
-| Your Access Key ID [none]|  | Id（让bos申请人提供）        |
+| Your Access Key ID [none]|  | ID（让bos申请人提供）        |
 | Your Secret Access Key ID|  | 秘钥（让bos申请人提供）      |
 | Default Region Name| Region  | region跟bos申请人员确认     |
 | Default Domain| Domain | region跟bos申请人员确认           |
