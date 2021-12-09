@@ -13,6 +13,12 @@ NVIDIA-Linux-x86_64-440.64.00.run
 
 ## cuda版本
 
+下载并安装cuda驱动
+```
+wget https://developer.download.nvidia.com/compute/cuda/10.2/Prod/local_installers/cuda_10.2.89_440.33.01_linux.run
+sudo sh cuda_10.2.89_440.33.01_linux.run
+```
+
 ```
 # cat /usr/local/cuda/version.txt 
 CUDA Version 10.2.89
