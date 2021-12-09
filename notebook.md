@@ -1,3 +1,7 @@
+# AI
+
+- [https://github.com/ShusenTang/Dive-into-DL-PyTorch](https://github.com/ShusenTang/Dive-into-DL-PyTorch)
+
 
 # 图像检索github开源
 
