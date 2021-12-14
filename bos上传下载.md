@@ -22,8 +22,8 @@ wget https://sdk.bce.baidu.com/console-sdk/linux-bcecmd-0.3.0.zip
 Your Access Key ID [none]: xxxxx
 Your Secret Access Key ID [none]: xxxxxx
 Your Security Token []: 
-Default Region Name [bj]: bd
-Default Domain [bj.bcebos.com]: bd.bcebos.com
+Default Region Name [bj]: bj
+Default Domain [bj.bcebos.com]: bj.bcebos.com
 Default use auto switch domain [yes]yes
 Default breakpoint_file_expiration [7] days: 30
 Default use https protocol [no]no
