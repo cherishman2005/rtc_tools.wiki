@@ -7,7 +7,9 @@
 * Filer：文件管理
 
 seaweedfs开源分布式文件系统，包括2部分：
+
 （1）文件索引：存在pika(redis)；
+
 （2）文件数据：通过文件索引找到了volume逻辑卷（volume），去读取文件数据。
 
 ## 查询文件夹下的文件和volumeId
