@@ -125,6 +125,10 @@ bcecmd bos cp bos:/seaweedfs/2314776959-1280x720.yuv  2314776959-1280x720.yuv
 
 执行bcecmd bos cp /tmp/dir/ bos:/bucket/prefix[/] -r命令时，本地为目录时bos路径结尾不论是否有”/”都会以prefix为目录名在bos端新建目录； 并将dir中Object全部拷贝到prefix目录下。
 
+## bos计费
+
+![image](https://user-images.githubusercontent.com/17688273/148002942-2f60a314-afb2-4913-8ada-14693f7b7a42.png)
+
 # 附注
 
 ![image](https://user-images.githubusercontent.com/17688273/136653896-8c90ca22-bd35-47b5-9ebb-c56bf366d2cd.png)
